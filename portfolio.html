@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Creative Developer</title>
+  <meta name="description" content="Personal portfolio showcasing my projects, skills, and creative work. Explore my journey as a developer." />
+  <link rel="stylesheet" href="/Web Dev End Term Project/portfolio.css">
+</head>
+<body>
+  
+  <!-- Hidden checkboxes to control popup visibility -->
+  <input type="checkbox" id="about-toggle" class="popup-toggle">
+  <input type="checkbox" id="projects-toggle" class="popup-toggle">
+  <input type="checkbox" id="hobbies-toggle" class="popup-toggle">
+  <input type="checkbox" id="contact-toggle" class="popup-toggle">
+  <div class="box1">Nithin Jagannathun</div>
+
+  <div class="main-container">
+    <div class="nav-container">
+      <!-- Profile Photo -->
+      <div class="photo-circle">
+        <img src="/Web Dev End Term Project/PFP.jpeg" alt="My Photo" class="photo">
+      </div>
+
+      <!-- About Me Link - Top Right -->
+      <label for="about-toggle" class="nav-link top-right">
+        <div class="link-box">
+          <span class="link-text">About Me</span>
+        </div>
+      </label>
+
+      <!-- Projects Link - Bottom Right -->
+      <label for="projects-toggle" class="nav-link bottom-right">
+        <div class="link-box">
+          <span class="link-text">Projects</span>
+        </div>
+      </label>
+
+      <!-- Hobbies Link - Bottom Left -->
+      <label for="hobbies-toggle" class="nav-link bottom-left">
+        <div class="link-box">
+          <span class="link-text">Hobbies</span>
+        </div>
+      </label>
+
+      <!-- Contact Link - Top Left -->
+      <label for="contact-toggle" class="nav-link top-left">
+        <div class="link-box">
+          <span class="link-text">Contact</span>
+        </div>
+      </label>
+    </div>
+
+    <!-- About Section Popup -->
+    <div class="popup about-popup">
+      <div class="popup-content">
+        <label for="about-toggle" class="close-btn">Close</label>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-text">
+          Welcome to my portfolio! I'm Nithin Jagannathun, a passionate learner and believer in self-improvement. I am currently pursuing a Computer Science degree in Scaler School of Technology.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projects Section Popup -->
+    <div class="popup projects-popup">
+      <div class="popup-content">
+        <label for="projects-toggle" class="close-btn">Close</label>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-text">Here are some of my recent projects:</p>
+        <ul class="project-list">
+          <li>Mono Knight - A fun platformer based on the concept of restriction movement, built during the Daydreaam 2025 Hackathon</li>
+            <img src="/Web Dev End Term Project/Mono Knight.png" width="200px">
+          <li>Starship Ace - A space-shooter crossed with an rpg style of growth, built as a passion project!</li>
+          <img src="/Web Dev End Term Project/Starships.png" width="200px">
+          <li>Personal Growth - My primary project is advance my own skills in the field of coding and web development</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hobbies Section Popup -->
+    <div class="popup hobbies-popup">
+      <div class="popup-content">
+        <label for="hobbies-toggle" class="close-btn">Close</label>
+        <h2 class="section-title">Hobbies</h2>
+        <p class="section-text">
+          When I'm not coding, you can find me painting, worldbuilding and reading novels!
+          <img src="/Web Dev End Term Project/Crystal Hermit Crab Finished.jpeg" width="100px"><br><img src="/Web Dev End Term Project/Space Painting.png" width="250px">
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact Section Popup -->
+    <div class="popup contact-popup">
+      <div class="popup-content">
+        <label for="contact-toggle" class="close-btn">Close</label>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-text">You can reach me through</p>
+        <div class="contact-info">
+          <p>✉ nithin.jagan2007@gmail.com</p>
+          <p>💼 linkedin.com/in/nithin-jagannathun-468704385/</p>
+          <p>🐙 github.com/Nithin-Jagannathun
+            <p>🎮 itch.io/profile/starlit-caverns</p>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
